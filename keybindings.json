@@ -1,0 +1,7 @@
+[
+  { "key": "*", "action": "back" },
+  { "key": "F1", "action": "voidItem" },
+  { "key": "F2", "action": "priceCheck" },
+  { "key": "F3", "action": "more" },
+  { "key": "F4", "action": "manager" }
+]
